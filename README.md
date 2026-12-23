@@ -45,6 +45,7 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 - [nuxtwind-daisy](https://nuxtwind-daisy.ossph.org) - Nuxtwind Daisy. Nuxtwind Daisy is a starter template project for Nuxt.js 3 + Tailwind CSS + Daisy UI with additional installed setup for custom font, icons, animation, and more.
 - [vitify-nuxt](https://github.com/kingyue737/vitify-nuxt) - Vuetify 3 + Nuxt 3, an opinionated admin starter template.
 - [Nuxtor](https://github.com/NicolaSpadari/nuxtor) - Nuxt 3 + Tauri 2 + UnoCSS, a starter template for building tiny & modern desktop apps
+- [nuxt-crud-vertical-slice](https://github.com/okayjk13-maker/nuxt-crud-vertical-slice) - Agent skill + runnable Nuxt 4 template for admin CRUD vertical slice: shared schema, tenant-scoped Nitro API, URL-synced table, dirty-check forms.
 
 ### Official Examples
 
