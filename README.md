@@ -64,6 +64,7 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 - [Introducing Nuxt Devtools](https://nuxt.com/blog/introducing-nuxt-devtools) - Unleash the Developer Experience with Nuxt and understand your app better than ever, by @antfu
 - [24 Time Saving Tips for Nuxt 3](https://masteringnuxt.com/blog/24-time-saving-tips-for-nuxt3) - Nuxt has so many amazing features. This article is a compilation of 24 tips to help you save time and write better Nuxt apps.
 - [Running Nuxt 3 in a Docker Container](https://markus.oberlehner.net/blog/running-nuxt-3-in-a-docker-container/) - In this article, we’ll dive into the world of Nuxt 3 and Docker, exploring how they can work together to streamline our development and deployment processes.
+- [Nuxt 3 end of life: what changes and how to upgrade](https://vuetelemetry.com/articles/nuxt-3-end-of-life) - What the 31 July 2026 end of support means in practice, the earlier postponed deadline, the official upgrade command and the codemods that automate part of the move to Nuxt 4.
 
 ### Books
 
