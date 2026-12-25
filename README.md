@@ -76,6 +76,7 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 
 | Name | Description | Repository |
 |---|---|---|
+| Easy CMS | Code-first CMS and app backend that runs inside your Nuxt app, with an admin UI, REST API and typed local API | https://github.com/maritonx/easy-cms |
 
 ### Projects Using Nuxt
 
