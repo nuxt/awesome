@@ -76,6 +76,7 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 
 | Name | Description | Repository |
 |---|---|---|
+| PadLab 3D | Controller calibration and gamepad tester with live 3D models of PS5, Xbox and Steam controllers. | https://github.com/AO-IO/controller-calibrator |
 
 ### Projects Using Nuxt
 
