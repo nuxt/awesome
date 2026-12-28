@@ -45,6 +45,7 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 - [nuxtwind-daisy](https://nuxtwind-daisy.ossph.org) - Nuxtwind Daisy. Nuxtwind Daisy is a starter template project for Nuxt.js 3 + Tailwind CSS + Daisy UI with additional installed setup for custom font, icons, animation, and more.
 - [vitify-nuxt](https://github.com/kingyue737/vitify-nuxt) - Vuetify 3 + Nuxt 3, an opinionated admin starter template.
 - [Nuxtor](https://github.com/NicolaSpadari/nuxtor) - Nuxt 3 + Tauri 2 + UnoCSS, a starter template for building tiny & modern desktop apps
+- [Contractor Starter Nuxt](https://github.com/instabids/contractor-starter-nuxt) - MIT Nuxt 3 + Vue 3 static starter with keyless sizing calculators and 47 offline bilingual Open Home Quote Standard (OHQS v1) scope forms.
 
 ### Official Examples
 
