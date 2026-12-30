@@ -65,6 +65,8 @@ Nuxt's goal is to make web development intuitive and performant, with a great de
 - [24 Time Saving Tips for Nuxt 3](https://masteringnuxt.com/blog/24-time-saving-tips-for-nuxt3) - Nuxt has so many amazing features. This article is a compilation of 24 tips to help you save time and write better Nuxt apps.
 - [Running Nuxt 3 in a Docker Container](https://markus.oberlehner.net/blog/running-nuxt-3-in-a-docker-container/) - In this article, we’ll dive into the world of Nuxt 3 and Docker, exploring how they can work together to streamline our development and deployment processes.
 
+- [The best hosting for a Vue or Nuxt app](https://vuetelemetry.com/articles/best-hosting-vue-nuxt-app) - A comparison of static, managed and VPS hosting options for Vue and Nuxt deployments; includes disclosed affiliate links.
+
 ### Books
 
 - [Nuxt.js beginners guide(Japanese)](https://github.com/potato4d/nuxt-beginners-guide) - Japan's first book that corresponds to Nuxt.js v2 and focuses on deep content(published by C&R Institute, author: HANATANI Takuma [@potato4d](https://github.com/potato4d)).
